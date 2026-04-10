@@ -1,0 +1,159 @@
+<section>
+   <h2>☕ Rekomendasi Coffee Shop</h2>
+
+   <!-- FILTER BUTTON -->
+   <div class="filter">
+      <button onclick="filterCoffee('all')">All</button>
+      <button onclick="filterCoffee('cozy')">Cozy</button>
+      <button onclick="filterCoffee('outdoor')">Outdoor</button>
+      <button onclick="filterCoffee('instagram')">Instagramable</button>
+   </div>
+
+   <div class="grid">
+
+      <!-- 1 -->
+      <div class="card coffee-item cozy" data-category="Cozy" onclick="showDetail(
+         'Allure Coffee',
+         'Tempat cozy dan santai untuk nongkrong.',
+         ['assets/allure/21.jpg','assets/allure/41.jpg'],
+         'Allure Coffee Manado',
+         '4.9 / 5'
+      )">
+         <img src="assets/allure/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Allure Coffee</h3>
+            <p>Tempat cozy dan santai.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.9)</div>
+         </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="card coffee-item cozy" data-category="Outdoor" onclick="showDetail(
+         'Naras Coffee',
+         'Coffee shop dengan area outdoor nyaman.',
+         ['assets/naras/4.jpg','assets/naras/3.jpg'],
+         'Naras Coffee Manado',
+         '4.5 / 5'
+      )">
+         <img src="assets/naras/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Nara's Coffee</h3>
+            <p>Area outdoor nyaman.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+         </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="card coffee-item cozy" data-category="Instagram" onclick="showDetail(
+         'Nuseum of Tanta Mien',
+         'Tempat instagramable dengan konsep unik.',
+         ['assets/nuseum/2.jpg','assets/nuseum/3.jpg'],
+         'Nuseum of Tanta Mien Manado',
+         '4.7 / 5'
+      )">
+         <img src="assets/nuseum/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Nuseum of Tanta</h3>
+            <p>Instagramable banget.</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+         </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="card coffee-item cozy" data-category="Cozy" onclick="showDetail(
+         'Memoria Coffee',
+         'Tempat nyaman untuk kerja dan santai.',
+         ['assets/memoria/2.jpg','assets/memoria/3.jpg'],
+         'Memoria Coffee Manado',
+         '4.6 / 5'
+      )">
+         <img src="assets/memoria/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Memoria Coffee</h3>
+            <p>Tempat nyaman untuk kerja dan santai.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.6)</div>
+         </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="card coffee-item cozy" data-category="Outdoor" onclick="showDetail(
+         'Noir Coffee',
+         'Coffee shop dengan view outdoor menarik.',
+         ['assets/noir/21.jpg','assets/noir/31.jpg'],
+         'Noir Coffee Manado',
+         '4.4 / 5'
+      )">
+         <img src="assets/noir/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Noir Coffee</h3>
+            <p>Pemandangan outdoor yang keren.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.4)</div>
+         </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="card coffee-item cozy" data-category="Instagram" onclick="showDetail(
+         'Four Kids 17',
+         'Desain modern dan estetik.',
+         ['assets/fourkids/4.jpg','assets/fourkids/31.jpg'],
+         'Four Kids 17 Manado',
+         '4.8 / 5'
+      )">
+         <img src="assets/fourkids/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Four Kids 17</h3>
+            <p>Desain modern dan estetik.</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+         </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="card coffee-item cozy" data-category="Cozy" onclick="showDetail(
+      'Rumah Kopi Tanjung Batu',
+         'Cocok untuk sarapan pagi.',
+         ['assets/tanjung/2.jpg','assets/tanjung/4.jpg'],
+         'Tanjung Batu Manado',
+         '4.5 / 5'
+      )">
+         <img src="assets/tanjung/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>Rumah Kopi Tanjung Batu</h3>
+            <p>Cocok untuk sarapan pagi.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+         </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="card coffee-item cozy" data-category="Outdoor" onclick="showDetail(
+         'M Coffee',
+         'Nuansa alam dan sejuk.',
+         ['assets/mcoffee/2.jpg','assets/mcoffee/4.jpg'],
+         'M Coffee Manado',
+         '4.6 / 5'
+      )">
+         <img src="assets/mcoffee/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>M Coffee</h3>
+            <p>Nuansa alam dan sejuk.</p>
+            <div class="rating">⭐⭐⭐⭐☆ (4.6)</div>
+         </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="card coffee-item cozy" data-category="Instagram" onclick="showDetail(
+         'KOEL Coffee',
+         'Spot foto yang instagramable.',
+         ['assets/koel/2.jpg','assets/koel/3.jpg'],
+         'KOEL Manado',
+         '4.7 / 5'
+      )">
+         <img src="assets/koel/1.jpg" onerror="this.src='assets/default.jpg'">
+         <div class="card-content">
+            <h3>KOEL</h3>
+            <p>Spot foto yang instagramable.</p>
+            <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+         </div>
+      </div>
+
+   </div>
+</section>
